@@ -1,0 +1,66 @@
+body {
+font-family: Arial, sans-serif;
+margin : 0;
+padding: 20px;
+background-color: skyblue;
+color:  rgb(10, 3, 102);
+}
+h1 {
+color: rgb(10, 3, 102);
+text-align: center;
+}
+h2 {
+margin-top: 0;
+font-size: 24px;
+}
+
+.intro {
+font-size: 18px;
+line-height: 1.6;
+}
+#penting {
+color: red;
+font-weight: bold;
+}
+a {
+color: green;
+text-decoration: none;
+}
+
+.kartu {
+width: 300px;
+margin: 0;
+padding: 20px;
+border: 2px solid;
+border-radius: 12px;
+box-sizing: border-box;
+box-shadow:rgb(31, 216, 139);
+border-radius: 12px;
+box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+p {
+    margin-bottom: 8px;
+}
+
+.tombol {
+    padding: 5px 20px;
+    color: teal;
+    border-radius: 12px;
+}
+
+.kartu {
+display: inline-block;
+margin: 0;
+width: 300px;
+border-radius: 12px;
+box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+.avatar {
+display:block;
+width: 80px;
+height: 80px;
+border-radius: 50%;
+}
